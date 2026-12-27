@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SPS",
+    "BRF",
+    "SES"
+  ],
+  "key": {
+    "S": "hyperion:enchanted_sugar_cane",
+    "R": "hyperion:enchanted_redstone",
+    "P": "minecraft:ender_pearl",
+    "B": "minecraft:bone",
+    "F": "minecraft:rotten_flesh",
+    "E": "minecraft:spider_eye"
+  },
+  "result": {
+    "id": "hyperion:slayer_codex",
+    "count": 1
+  }
+}
